@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T17:46:08.637Z",
+  "updatedAt": "2026-12-27T17:54:20.609Z",
   "lastHeartbeatAt": "2026-12-27T15:02:09.659Z",
-  "consecutiveFailures": 1,
+  "consecutiveFailures": 0,
   "calendars": {
     "CEnT-S": {
       "rows": {
